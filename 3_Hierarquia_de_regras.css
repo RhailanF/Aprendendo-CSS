@@ -1,0 +1,33 @@
+/* HIERARQUIA DE REGRAS */
+
+
+h1 {
+
+    color: crimson;
+    font-family: Verdana;
+    height: 50px;
+
+}
+
+ul {
+
+    color: aqua;
+    font-family: Arial;
+    font-size: 20px;
+
+}
+
+ul {
+
+    color: rgb(247, 0, 255);
+    font-family: Arial;
+    font-size: 20px;
+
+}
+
+/* A HIERARQUIA FUNCIONA DA SEGUINTE MANEIRA:
+
+    O CSS VAI LER O CÓDIGO DE CIMA PARA BAIXO,
+    E SE TIVER MAIS DE UMA DECLARAÇÃO PARA MESMA PROPRIEDADE,
+    ELE VAI EXECUTAR A ÚLTIMA, QUE ESTÁ MAIS ABAIXO!
+*/

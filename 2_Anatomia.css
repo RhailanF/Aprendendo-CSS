@@ -1,0 +1,49 @@
+/*ANATOMIA*/
+
+h1 {
+
+    color: blue;
+    font-size: 30px;
+    font-family: Arial;
+    text-align: center;
+
+}
+
+
+/*
+
+TUDO QUE ESTÁ ABAIXO NESSE COMENTARIO É A DECLARAÇÃO   
+
+h1 {
+
+    color: blue;
+    font-size: 30px;
+    font-family: Arial;
+    text-align: center;
+
+}
+*/
+
+
+
+/*
+    h1 = SELETOR
+*/
+
+/*
+    {} = CONTEXTO
+*/
+
+/*
+  color = PROPRIEDADE
+  font-size = PROPRIEDADE
+  font-family = PROPRIEDADE
+  text-align = PROPRIEDADE
+*/
+
+/*
+  blue = VALOR DA PROPRIEDADE
+  30px = VALOR DA PROPRIEDADE
+  Arial = VALOR DA PROPRIEDADE
+  center = VALOR DA PROPRIEDADE
+*/
